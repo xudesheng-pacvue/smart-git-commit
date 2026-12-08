@@ -238,7 +238,7 @@ MIT - 详见 [LICENSE](./LICENSE) 文件
 
 本项目基于 [Emoji-Log-VSCode](https://github.com/ahmadawais/Emoji-Log-VSCode) 项目进行改版和扩展开发。
 
-- **原项目作者**: Ahmad Awais ([@MrAhmadAwais](https://twitter.com/MrAhmadAwais))
+- **原项目作者**: [Ahmad Awais](https://github.com/ahmadawais/)
 - **原项目许可证**: MIT
 - **原项目地址**: https://github.com/ahmadawais/Emoji-Log-VSCode
 
